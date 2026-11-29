@@ -15,6 +15,14 @@
     <link>https://cherrieant-z.github.io/newscast/</link>
   </image>
     <item>
+      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-30)</title>
+      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-30) 发布日期：2026-11-30 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「一个数如果没法失败，它就不是在检查。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·独立开发） 【本期课题】What Kept Your Side Project&apos;s Numbers Honest This Year? Mine Lied to Me Four Times 0. 这是个什么 一个人做了六个小发布站，其中一个站是花二十九美元就能提交一条产品信息的付费收录站，另外还有工具目录、几个新闻站和一个 SEO 工具，打开这些站能看收录信息或者查 SEO 数据。 1. 谁在为什么掏钱 想把自己的产品挂到发</description>
+      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-30.mp3" length="4831776" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 04:12:12 -0000</pubDate>
+      <itunes:duration>805</itunes:duration>
+    </item>
+    <item>
       <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-29)</title>
       <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-29) 发布日期：2026-11-29 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「别赌爆款，用小产品快速试错跑出机会。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：人工投喂） 【本期课题】他一个人，3年做了25个产品，去年赚了740万 0. 这是个什么 法国独立开发者 Marc Lou 做了一组小工具，比如 ShipFast 是帮开发者快速搭 SaaS 的代码模板，CodeFast 教人更快学会独立开发，DataFast 是轻量数据分析工具，TrustMRR 是收入验证工具，都是给想独立做产品的人用的。 1. 谁在为什么掏钱 想独立做产品、想赚钱的 builder，也就是独立开发者。 2. 怎么收钱</description>
       <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-29.mp3" length="5026320" type="audio/mpeg"/>
@@ -117,14 +125,6 @@
       <guid isPermaLink="false">2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 03:16:00 -0000</pubDate>
       <itunes:duration>704</itunes:duration>
-    </item>
-    <item>
-      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-16)</title>
-      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-16) 发布日期：2026-11-16 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「先算清换工具要花多少时间，再决定换不换。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：Reddit·个人项目） 【本期课题】I built bookkeeping + invoicing for Canadian businesses. Roast it 0. 这是个什么 Setttle 是一个网站，给加拿大做小生意的人管开票、收钱、对账和记账，打开就能用。 1. 谁在为什么掏钱 加拿大本地做小生意的人，需要开票、收款、对账，又不想用 Wave 的人。 2. 怎么收钱、有没有真的赚到 两个档：每月 9 加元，一家公司、</description>
-      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-16.mp3" length="4519728" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 04:14:38 -0000</pubDate>
-      <itunes:duration>753</itunes:duration>
     </item>
 </channel>
 </rss>
