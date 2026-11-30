@@ -15,6 +15,14 @@
     <link>https://cherrieant-z.github.io/newscast/</link>
   </image>
     <item>
+      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-01)</title>
+      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-01) 发布日期：2026-12-01 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「把内容分发当成 CI/CD，每天省下复制粘贴的时间。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·副业项目） 【本期课题】I Automated My Entire Content Distribution Pipeline with GitHub Actions &amp; Python (Zero Hosting Cost) 0. 这是个什么 这是一个用 GitHub Actions 和 Python 自动分发内容的系统，用户打开后能自动把写好的文章和社交帖子发到多个平台，并靠一个卖 12 美元的数字工具包赚</description>
+      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-12-01.mp3" length="4485024" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 02:49:11 -0000</pubDate>
+      <itunes:duration>747</itunes:duration>
+    </item>
+    <item>
       <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-30)</title>
       <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-30) 发布日期：2026-11-30 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「一个数如果没法失败，它就不是在检查。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·独立开发） 【本期课题】What Kept Your Side Project&apos;s Numbers Honest This Year? Mine Lied to Me Four Times 0. 这是个什么 一个人做了六个小发布站，其中一个站是花二十九美元就能提交一条产品信息的付费收录站，另外还有工具目录、几个新闻站和一个 SEO 工具，打开这些站能看收录信息或者查 SEO 数据。 1. 谁在为什么掏钱 想把自己的产品挂到发</description>
       <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-30.mp3" length="4831776" type="audio/mpeg"/>
@@ -117,14 +125,6 @@
       <guid isPermaLink="false">2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 04:39:52 -0000</pubDate>
       <itunes:duration>664</itunes:duration>
-    </item>
-    <item>
-      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-17)</title>
-      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-17) 发布日期：2026-11-17 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「先动手做个能跑的东西，比想清楚更重要。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：HN·独立开发作品） 【本期课题】Fakemetrics.com – &quot;build in public&quot; like a superstar 0. 这是个什么 Fakemetrics.com 是一个网站，能生成看起来像真的 Stripe 用户增长截图，给那些想假装自己产品有收入的人用。 1. 谁在为什么掏钱 想在网上装成 build in public 明星、但没有真实收入的人，他们需要一张完美的 Stripe 用户增长截图。 2. 怎么</description>
-      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-17.mp3" length="4226112" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 03:16:00 -0000</pubDate>
-      <itunes:duration>704</itunes:duration>
     </item>
 </channel>
 </rss>
