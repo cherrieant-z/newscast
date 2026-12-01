@@ -15,6 +15,14 @@
     <link>https://cherrieant-z.github.io/newscast/</link>
   </image>
     <item>
+      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-02)</title>
+      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-02) 发布日期：2026-12-02 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「接口返回成功，不等于客户拿到结果。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·单人公司） 【本期课题】5 Observability Gaps I Found in My Own Production Agents (And Fixed in One Night) 0. 这是个什么 这是一个独立开发者给自己跑在生产环境里的 AI 代理做的一次排查记录，他把五个监控盲区找出来，用一个晚上补上了。 1. 谁在为什么掏钱 用他代理下单的客户，具体是来买数字产品的人，比如想卖 PDF 课程的人。 2. 怎么收钱</description>
+      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-12-02.mp3" length="4771440" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 04:45:13 -0000</pubDate>
+      <itunes:duration>795</itunes:duration>
+    </item>
+    <item>
       <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-01)</title>
       <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-01) 发布日期：2026-12-01 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「把内容分发当成 CI/CD，每天省下复制粘贴的时间。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·副业项目） 【本期课题】I Automated My Entire Content Distribution Pipeline with GitHub Actions &amp; Python (Zero Hosting Cost) 0. 这是个什么 这是一个用 GitHub Actions 和 Python 自动分发内容的系统，用户打开后能自动把写好的文章和社交帖子发到多个平台，并靠一个卖 12 美元的数字工具包赚</description>
       <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-12-01.mp3" length="4485024" type="audio/mpeg"/>
@@ -117,14 +125,6 @@
       <guid isPermaLink="false">2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 04:14:50 -0000</pubDate>
       <itunes:duration>735</itunes:duration>
-    </item>
-    <item>
-      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-18)</title>
-      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-18) 发布日期：2026-11-18 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「先让代理替你动手，你才能腾出手想下一步。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：HN·独立开发作品） 【本期课题】One cloud computer for all your agents 0. 这是个什么 box 是 Simular 团队发布的一个云端电脑服务，给 AI 代理用。它提供一个远程 Ubuntu 桌面，里面装了 Chrome 和 shell，你的 AI 可以通过 MCP 驱动它，而你自己的电脑可以空出来干别的。 1. 谁在为什么掏钱 想把自己的 ChatGPT 基础版变成个人代理的人，或者想让 C</description>
-      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-18.mp3" length="3986640" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 04:39:52 -0000</pubDate>
-      <itunes:duration>664</itunes:duration>
     </item>
 </channel>
 </rss>
