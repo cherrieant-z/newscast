@@ -15,6 +15,14 @@
     <link>https://cherrieant-z.github.io/newscast/</link>
   </image>
     <item>
+      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-04)</title>
+      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-04) 发布日期：2026-12-04 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「先通支付，再写描述，顺序反了白忙。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·独立开发） 【本期课题】I Put the Same Dev Toolkit on 5 Marketplaces — Here&apos;s What Actually Happened 0. 这是个什么 这是一个可以直接放进 FastAPI 项目里的通知模块，能发 Telegram、WhatsApp 和邮件提醒，自带重试和限流，打包成 zip 卖。 1. 谁在为什么掏钱 用 FastAPI 做项目、需要加通知功能的开发者。 2. 怎么</description>
+      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-12-04.mp3" length="4924656" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 03:12:57 -0000</pubDate>
+      <itunes:duration>820</itunes:duration>
+    </item>
+    <item>
       <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-02)</title>
       <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-12-02) 发布日期：2026-12-02 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「接口返回成功，不等于客户拿到结果。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：dev.to·单人公司） 【本期课题】5 Observability Gaps I Found in My Own Production Agents (And Fixed in One Night) 0. 这是个什么 这是一个独立开发者给自己跑在生产环境里的 AI 代理做的一次排查记录，他把五个监控盲区找出来，用一个晚上补上了。 1. 谁在为什么掏钱 用他代理下单的客户，具体是来买数字产品的人，比如想卖 PDF 课程的人。 2. 怎么收钱</description>
       <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-12-02.mp3" length="4771440" type="audio/mpeg"/>
@@ -117,14 +125,6 @@
       <guid isPermaLink="false">2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 04:18:01 -0000</pubDate>
       <itunes:duration>728</itunes:duration>
-    </item>
-    <item>
-      <title>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-19)</title>
-      <description>全球AI资讯要点、一人公司搞钱拆解与权威要闻汇总 (2026-11-19) 发布日期：2026-11-19 &amp;nbsp;&amp;nbsp; 内容属性：纯干货无寒暄 · 案例深度拆解 · 权威要闻逐条播报 --- 💡 今日金句 (Quote of the Day) 🌟 「自己缺什么就动手补什么，小工具也能解决真麻烦。」 --- 💰 一人公司搞钱案例拆解（真实项目 · 来源：HN·独立开发作品） 【本期课题】Natel, a Self-Hosted Google Contacts Alternative for CardDAV, 20MB RAM 0. 这是个什么 Natel 是一个自托管的网页通讯录编辑器，给那些自己搭了 CardDAV 服务器、想在电脑浏览器里编辑联系人的人用。 1. 谁在为什么掏钱 目前主要是开发者自己在用，还没有多少其他用户。 2. 怎么收钱、有没有真的赚到 开发者自己用，和</description>
-      <enclosure url="https://cherrieant-z.github.io/newscast/audio/newscast_2026-11-19.mp3" length="4411152" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 04:14:50 -0000</pubDate>
-      <itunes:duration>735</itunes:duration>
     </item>
 </channel>
 </rss>
